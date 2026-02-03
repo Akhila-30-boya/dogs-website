@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog World</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-image: url("https://images.unsplash.com/photo-1517849845537-4d257902454a");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 30px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            text-align: center;
+            padding: 15px;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 10px 0 5px;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: #333;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🐶 Welcome to Dogs World 🐾</h1>
+    <p>Discover Popular Dog Breeds</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1558788353-f76d92427f16" alt="Labrador">
+        <h3>Labrador Retriever</h3>
+        <p>Friendly, outgoing, and high-spirited companions.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8" alt="German Shepherd">
+        <h3>German Shepherd</h3>
+        <p>Confident, courageous, and smart working dog.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1544568100-847a948585b9" alt="Golden Retriever">
+        <h3>Golden Retriever</h3>
+        <p>Intelligent, friendly, and devoted family dog.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d" alt="Bulldog">
+        <h3>Bulldog</h3>
+        <p>Calm, courageous, and friendly companion.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1518020382113-a7e8fc38eac9" alt="Poodle">
+        <h3>Poodle</h3>
+        <p>Active, proud, and very smart dog breed.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1507149833265-60c372daea22" alt="Beagle">
+        <h3>Beagle</h3>
+        <p>Curious, friendly, and merry little hound.</p>
+    </div>
+
+    <div class="card">
+    <img src="https://images.unsplash.com/photo-1525253086316-d0c936c814f8" alt="Rottweiler">
+    <h3>Rottweiler</h3>
+    <p>Loyal, confident, and protective family guardian.</p>
+</div>
+
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b" alt="Siberian Husky">
+    <h3>Siberian Husky</h3>
+    <p>Energetic, friendly, and known for their wolf-like looks.</p>
+</div>
+
+
+</div>
+
+<footer>
+    © 2026 Dog World | All About Dogs
+</footer>
+
+</body>
+</html>
